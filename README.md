@@ -6,7 +6,7 @@
 
 - 🎨 **Макет в Figma**: [Открыть макет](https://www.figma.com/proto/KpjJdvnkUsATnv75GPoyU1/Converter-Copy?node-id=0-1&p=f&t=N9VkF9rDn8QEv0XC-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&fuid=1558828835130235927)
 - 📂 **Исходные файлы (Google Диск)**: [Скачать архив с проектом](ВСТАВИТЬ)
-- 🌐 **Живой сайт (Demo)**: [Посмотреть в браузере](https://ВАША_ССЫЛКА_НА_САЙТ)
+- 🌐 **Живой сайт (Demo)**: [Посмотреть в браузере]([https://ВАША_ССЫЛКА_НА_САЙТ](https://converter-delta-ruby.vercel.app/))
 
 ## 🌟 Основные возможности
 
