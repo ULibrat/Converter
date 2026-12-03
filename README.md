@@ -5,7 +5,7 @@
 ## 🔗 Полезные ссылки
 
 - 🎨 **Макет в Figma**: [Открыть макет](https://www.figma.com/proto/KpjJdvnkUsATnv75GPoyU1/Converter-Copy?node-id=0-1&p=f&t=N9VkF9rDn8QEv0XC-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&fuid=1558828835130235927)
-- 📂 **Исходные файлы (Google Диск)**: [Скачать архив с проектом](ВСТАВИТЬ)
+- 📂 **Исходные файлы (Google Диск)**: [Скачать архив с проектом](https://docs.google.com/presentation/d/15sYCecWV6_ufWw5UTWta8GWlOpjylSFT/edit?usp=sharing&ouid=112485997016080504210&rtpof=true&sd=true)
 - 🌐 **Живой сайт (Demo)**: [Посмотреть в браузере](https://converter-delta-ruby.vercel.app/)
 
 ## 🌟 Основные возможности
